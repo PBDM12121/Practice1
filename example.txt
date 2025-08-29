@@ -1,0 +1,7 @@
+ EditPlus is a text editor, HTML editor, PHP editor and Java editor for Windows. While it can serve as a good Notepad replacement, it also offers many powerful features for Web page authors and programmers.
+
+
+    Syntax highlighting for HTML, PHP, Java, C/C++, CSS, ASP, Perl, JavaScript and VBScript. Also, it can be extended for other programming languages based on custom syntax files.
+
+
+    Seamless Web browser for previewing HTML pages, and FTP commands for uploading local files to FTP server
